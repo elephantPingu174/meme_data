@@ -1,0 +1,101 @@
+data_pobrania,kod,nazwa,upvotes,mentions,rank,mention_change,source_url
+2026-12-09T02:47:17+01:00,NVDA,NVIDIA,14598,906,1,-303,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,SPY,SPDR S&P 500 ETF Trust,1623,201,2,-40,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,QQQ,Invesco QQQ ETF,260,146,3,27,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,LULU,lululemon athletica,265,90,4,71,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,MU,Micron Technology,649,82,5,-9,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,AMD,AMD,290,74,6,6,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,MSFT,Microsoft,109,62,7,35,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,TSLA,Tesla,140,60,8,-155,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,PWC,Invesco Capital Management LLC - Invesco Dynamic Market ETF,392,55,9,43,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,DTE,DTE Energy,1764,51,10,12,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,GOOG,Alphabet (Google),139,50,11,27,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,ET,Energy Transfer Partners,66,48,12,0,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,MSTR,MicroStrategy,103,48,13,-32,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,GOOGL,Alphabet (Google),153,47,14,16,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,NYT,New York Times,213,38,15,15,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,AVGO,Broadcom,92,37,16,13,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,META,Meta Platforms (Facebook),191,34,17,-8,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,SPCX,SpaceX,190,33,18,-51,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,SOXL,Direxion Shares ETF Trust - Direxion Daily Semiconductor Bull 3X Share,57,32,19,12,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,YOU,CLEAR Secure,50,32,20,3,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,SMCI,Supermicro,50,31,21,16,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,VOO,Vanguard S&P 500 ETF,51,31,22,7,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,IT,Gartner,694,25,23,-9,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,AM,Antero Midstream,43,25,24,-6,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,GME,GameStop,85,25,25,11,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,NBIS,Nebius Group,51,25,26,13,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,SNDK,Sandisk,529,25,27,-22,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,RDDT,Reddit,81,24,28,10,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,AAPL,Apple,48,23,29,-5,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,ORCL,Oracle,25,19,30,-10,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,ASTS,AST SpaceMobile,112,18,31,5,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,IP,International Paper,107,16,32,1,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,NET,Cloudflare,22,13,33,3,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,SLS,Sellas Life Sciences,46,13,34,12,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,ALL,Allstate,138,12,35,1,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,PANW,Palo Alto Networks,15,12,36,2,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,CRWV,CoreWeave,17,12,37,-4,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,AMZN,Amazon,32,11,38,0,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,ON,ON Semiconductor,30,11,39,-1,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,ES,Eversource Energy,22,10,40,-6,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,CRWD,CrowdStrike,11,10,41,5,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,LAES,SEALSQ,20,10,42,-6,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,NOW,ServiceNow,20,9,43,-4,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,BE,Bloom Energy,34,9,44,1,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,PUMP,ProPetro,27,9,45,6,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,IREN,Iris Energy,13,9,46,2,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,KO,Coca-Cola,25,8,47,5,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,AGI,Alamos Gold,6,8,48,-5,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,FCF,First Commonwealth Financial Corp,428,8,49,6,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,UP,Wheels Up,18,8,50,-6,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,DJT,Trump Media & Technology Group,13,8,51,1,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,SO,Southern Company,20,7,52,-4,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,IQ,iQIYI,22,7,53,1,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,PLTR,Palantir,10,7,54,1,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,JUST,Goldman Sachs ETF Trust - Goldman Sachs Just Us Large Cap Equity ETF,247,7,55,2,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,SCHD,Schwab Strategic Trust - CSIM Schwab US Dividend Equity ETF,27,7,56,-5,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,SMH,VanEck Vectors ETF Trust - VanEck Vectors Semiconductor ETF,14,7,57,-1,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,SOXX,BlackRock Institutional Trust Company N.A. - BTC iShares PHLX Semicond,13,7,58,5,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,SGOV,iShares Trust - iShares 0-3 Month Treasury Bond ETF,11,7,59,1,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,CIA,Citizens Inc,8,7,60,-2,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,RKLB,Rocket Lab USA,85,7,61,-9,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,DC,Dakota Gold,17,7,62,0,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,EU,enCore Energy,18,7,63,-10,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,LINK,Interlink Electronics,96,7,64,-1,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,WMT,Walmart,24,6,65,2,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,NFLX,Netflix,14,6,66,-8,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,JPM,JPMorgan Chase,9,6,67,4,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,BB,BlackBerry,9,6,68,5,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,VTI,Vanguard Total Stock Market ETF,4,6,69,-8,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,IWM,BlackRock Institutional Trust Company N.A. - BTC iShares Russell 2000,8,6,70,-3,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,HOOD,Robinhood,6,6,71,-3,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,FOR,Forestar Group,22,6,72,2,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,ANY,Sphere 3D,25,6,73,1,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,SMR,NuScale Power,6,6,74,6,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,FNMA,Fannie Mae,10,6,75,3,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,FMCC,Freddie Mac,10,6,76,3,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,INTC,Intel,7,5,77,-16,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,BA,Boeing,22,5,78,3,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,IBM,IBM,10,5,79,0,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,SNPS,Synopsys,11,5,80,5,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,UNH,UnitedHealth,17,5,81,2,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,CC,Chemours,8,5,82,1,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,CPA,Copa Holdings,12,5,83,4,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,ATR,AptarGroup,9,5,84,4,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,GLD,SSgA SPDR Gold Shares,7,5,85,2,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,VT,"Vanguard Group, Inc. - Vanguard Total World Stock ETF",3,5,86,0,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,TLT,BlackRock Institutional Trust Company N.A. - BTC iShares 20+ Year Trea,11,5,87,4,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,EVER,EverQuote,16,5,88,3,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,CMPS,COMPASS Pathways,10,5,89,2,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,DRTS,Alpha Tau Medical,5,5,90,1,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,IMCC,IM Cannabis,15,5,91,5,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,MSS,Maison Solutions,16,5,92,4,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,RR,Richtech Robotics,6,5,93,2,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,DAY,Dayforce,22,5,94,4,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,LOT,Lotus Technology,24,5,95,3,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,WAY,Waystar,6,5,96,4,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,TP,Ticketplus,4,5,97,-1,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,DOW,Dow,22,4,98,2,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,NKE,Nike,4,4,99,3,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
+2026-12-09T02:47:17+01:00,ASML,ASML,6,4,100,-7,https://feargreedmeter.com/top-100-most-popular-meme-stocks-today
